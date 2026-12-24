@@ -23,7 +23,7 @@
     "typescript": "^7.0.2"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/d3": "^7.4.3",
     "esbuild": "^0.28.2",
     "lighthouse": "^13.4.0",
